@@ -1,26 +1,40 @@
 name: Publish Website
-
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
 jobs:
-  build-deploy:
+  publish:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
-
-      - name: Set up Quarto
-        uses: quarto-dev/quarto-actions/setup@v2
-
-      # The publish action runs "quarto publish gh-pages" under the hood.
-      # This compiles the website and all defined alternative formats (like Typst PDF, EPUB, Word, OpenDocument, GFM)
-      # into the _site/ output directory and deploys it to the gh-pages branch.
-      - name: Publish to GitHub Pages
-        uses: quarto-dev/quarto-actions/publish@v2
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: quarto-dev/quarto-actions/setup@v2
+      - run: quarto render
+      - name: Check output
+        run: |
+          test -s _site/index.html
+          for src in docs/*.qmd; do
+            for ext in html pdf epub odt md; do
+              test -s "_site/${src%.qmd}.$ext"
+            done
+          done
+      - uses: actions/upload-pages-artifact@v4
         with:
-          target: gh-pages
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          path: _site
+      - uses: actions/deploy-pages@v4
+        id: deployment
