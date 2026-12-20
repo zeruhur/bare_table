@@ -1,0 +1,141 @@
+---
+title: "Sown Ground"
+author: Roberto Bisceglie
+format:
+  html: {}
+  typst:
+    fontsize: 11pt
+  epub: default
+  odt: default
+  gfm: default
+---
+
+**2 players · 15–30 min** / 48 tokens in two colours, a coin and twelve spaces
+
+> **Design draft** · The blind opening variant needs a way to reveal token colours.
+
+
+
+## The Idea
+
+Twelve spaces in a loop, tokens of two colors, and shifting piles moving between them. There's no board to buy: the layout is drawn or improvised, and control of the ground is measured by who holds the majority in each space. Whoever locks down the most spaces wins.
+
+This is a transformation of the mancala family of sowing games — the tradition that also produced the modern branded "Kalaha" board. Classic mancala measures accumulation: you sow seeds around the board to bank them in your own personal store. SOWN GROUND removes the store entirely and asks a different question of the same sowing action: not *how much have you collected*, but *how much ground do you hold*.
+
+---
+
+## Components
+
+- Twelve spaces arranged in a single loop.
+- 48 small tokens split into two equal, visually distinct sets of 24 (one set per player).
+- A coin, for the opening flip.
+
+### Substitutions
+
+- **The board.** Any twelve containers arranged in a ring or a line will do: an egg carton (its two rows of six can be read as one loop, bending at both ends), twelve bowls or cups, or twelve boxes drawn on paper as a rough track. What the board must preserve: twelve distinct spaces, in a fixed order, that hold tokens or get swept clear.
+- **The tokens.** Any two sets of 24 small objects that are easy to tell apart at a glance: two colors of dried bean, two coin denominations, two button shapes. What they must preserve: unambiguous ownership at a glance — players will be counting majorities constantly.
+- **The coin.** Any generic 50/50 randomizer: a coin flip, a die read odd/even, a phone's built-in coin flip.
+
+---
+
+## Setup
+
+1. Lay out the twelve spaces in a loop — a physical line, or bent into two rows of six connected at both ends. The shape doesn't matter, only the fixed order of spaces around it.
+2. Place 2 tokens of each color into every space (4 tokens total per space; 48 on the board altogether).
+3. Flip a coin to see who moves first.
+
+---
+
+## Claiming Ground
+
+There are no player-owned rows here — ownership of a space is decided by majority alone. **A space is claimed the moment a player's tokens gain a strict majority there, as the direct result of that player's own move** (see Sowing, below). Once claimed:
+
+- Stack that space's tokens into a single tower instead of leaving them spread out. A stacked space is visibly locked.
+- A locked space is permanently out of play: skip it when sowing, and never pick up from it again.
+
+No separate marker piece is needed — the stack itself is the ownership marker.
+
+---
+
+## Sowing
+
+On your turn:
+
+1. Choose any **unclaimed** space that currently holds at least one of your own tokens.
+2. Pick up every token in that space, both colors, into your hand.
+3. Moving one space at a time around the loop in a fixed direction (agree on clockwise before the match and keep it that way for the whole game), place one token from your hand into each following space. **You choose which token from your hand to place at each step** — you are not required to place them in the order you picked them up.
+4. Skip any claimed (stacked) space entirely as you pass it — no token goes there, and it doesn't count as a step.
+5. Continue until your hand is empty. If you loop all the way around the board, keep going, including back into the space you started from — it's just another unclaimed space now.
+6. Check the **last space** where you placed a token. If your color strictly outnumbers the other color there, claim it immediately. If it's tied, or the other color has more, nothing happens — the tokens simply stay where you dropped them.
+
+Only the final space of a sow is ever checked for a claim. Spaces you passed through along the way are left alone, even if a majority formed there in passing.
+
+---
+
+## Passing and Ending
+
+If it's your turn and no unclaimed space holds any of your tokens, you must pass. Play continues to your opponent.
+
+The game ends the instant either of these happens:
+
+- **A player claims 7 spaces** (a majority of the 12) — they win immediately, regardless of what's left on the board.
+- **Both players pass in succession**, with no legal move available to either — the game ends at once. Whoever holds more claimed spaces wins. If tied, whoever currently has more of their own tokens sitting in unclaimed spaces wins the tie.
+
+---
+
+## Variants (flexible — change these freely)
+
+- **Chosen direction.** Instead of a fixed sowing direction, let the mover choose clockwise or counterclockwise each turn. Raises the skill ceiling considerably.
+- **Smaller board.** Eight or ten spaces with 3 tokens of each color per space plays in under 15 minutes.
+- **Blind opening.** If your tokens have a blank reverse side (coins work well for this), deal the starting tokens face-down and reveal only as spaces are picked up or sown into, for a fog-of-war opening.
+
+---
+
+## What's Structural
+
+These hold regardless of variant: twelve fixed spaces in a loop, majority-of-two-colors as the only claim condition, checking only the final space of a sow, claimed spaces as permanently locked and skipped, and 7 claimed spaces as an instant win.
+
+Starting token count, sowing direction, board size, and the tiebreak are all adjustable without breaking the design.
+
+---
+
+## Accessibility Notes
+
+This design leans on: fine motor control (placing single tokens repeatedly, sometimes many in one turn), continuous counting (majority checks happen constantly, every turn), and color discrimination (the two token sets must be told apart at a glance — shape or size differences work as well as color and are worth preferring if color vision is a concern at the table).
+
+---
+
+## Design Notes
+
+**The store is gone on purpose.** Classic mancala's defining feature — banking seeds into a personal store — measures accumulation, not ground held. Area control needed a different win condition entirely, so the store was cut rather than repurposed; keeping it around as a vestigial feature would have left a component that no longer did anything.
+
+**Stacking replaces a marker piece.** An area-control game needs some way to show a space is locked down. Rather than introduce a third kind of token just for this, ownership is shown through a change of state — tokens spread out versus stacked into a tower — which the existing pieces already support without addition.
+
+**Only the last space of a sow is checked.** This keeps the core procedure teachable in one pass: players only ever need to look at one space per turn to know whether anything happened, not track majority shifts across every space they touched.
+
+**Letting the mover choose sow order is the one real departure from mancala's usual "no decisions once you pick up."** Classic mancala's seeds are identical, so there's nothing left to decide once you've chosen a pit — the order is forced. Here, the handful you pick up is a mix of two colors, and deciding where in the sequence to drop your own color is the main tactical lever of the entire game. Forcing pickup order instead would flatten most of the decision space, so this is kept structural rather than optional.
+
+**7 claims, not 12, ends the game early on purpose.** Waiting for all twelve spaces to lock down would drag out games that are already decided; a majority threshold lets a dominant position end the match without playing out a foregone conclusion.
+
+**This hasn't been extensively playtested.** The starting counts (2+2 per space) and board size (12) are a reasonable opening guess based on classic mancala's own numbers, not a tuned result. If games run too short, too long, or too swingy on first-move advantage, the Smaller Board or Chosen Direction variants are the first levers to try before touching the core rules.
+
+---
+
+## Quick Reference
+
+| Situation | Result |
+|---|---|
+| Sow from an unclaimed space holding your tokens | Pick up all tokens, distribute one per following space in your chosen order, skipping claimed spaces |
+| Last space of a sow ends in your majority | Claim it — stack its tokens, lock it permanently |
+| Last space ties or favors the other color | Nothing happens |
+| No unclaimed space holds your tokens | Pass |
+| One player reaches 7 claimed spaces | Immediate win |
+| Both players pass in a row | Game ends — most claims wins, ties broken by tokens on the board |
+
+---
+
+SOWN GROUND
+
+© 2026 Roberto Bisceglie
+
+This work is licensed under Creative Commons Attribution-ShareAlike 4.0 International. To view a copy of this license, visit <https://creativecommons.org/licenses/by-sa/4.0/>

@@ -1,0 +1,175 @@
+---
+title: "Table Stakes"
+author: Roberto Bisceglie
+format:
+  html: {}
+  typst:
+    fontsize: 11pt
+  epub: default
+  odt: default
+  gfm: default
+---
+
+**2 players** / Two decks with jokers, 40 counters and wound markers
+
+> **Design draft** · Incomplete prototype. The draw step and joker abilities are missing. Combat and Flow costs are under review.
+
+A Two-Player Card Battle for Two Standard Decks
+
+## Overview
+
+Two players. Two decks of ordinary playing cards. No custom cards, no printed abilities, no shopping list. Everything you need to know is on the cards already in your hands, once you know how to read them.
+
+Each player builds a small force of units and effects, sends them at the other player's Integrity, and defends their own. First player to reduce their opponent's Integrity to zero wins.
+
+## What You Need
+
+- Two standard 54-card decks (52 cards plus both jokers), one per player, kept separate.
+- 20 tokens per player to track Integrity. Coins, poker chips, or beads all work.
+- A separate pile of Wound tokens, visually different from the Integrity tokens.
+
+## Setup
+
+1. Each player shuffles their own deck.
+2. Each player takes 20 Integrity tokens.
+3. Each player picks one suit as their Alignment (see below).
+4. Each player looks at their two jokers and picks one Signature ability for the match (see below).
+5. Decide who goes first.
+6. The player going first draws a starting hand of 5 cards. The other player draws 6.
+
+## Reading the Cards
+
+There is no card text to read. Every card's job comes from its color, suit, and rank.
+
+**Color tells you how long the card lasts.**
+- Black cards are Assets. Once played, they stay on the table.
+- Red cards are Actions. Once played, they resolve immediately and go to the discard pile.
+
+**Suit tells you what kind of card it is.**
+- Spades: a Unit. Can attack and defend.
+- Clubs: a Structure. Stays on the table and provides an ongoing effect, but cannot attack or defend. While you have at least one Structure in play, gain 1 extra Flow at the start of each of your turns; this applies once no matter how many Structures you have, on top of whatever a Jack, Queen, or King of Clubs does.
+- Hearts: an Event. Play it on your own turn only. A number card or Ace of Hearts, on play, gains you 1 Integrity, on top of whatever a Jack, Queen, or King of Hearts does.
+- Diamonds: a Reaction. Play it any time, even during your opponent's turn. A number card or Ace of Diamonds can be played to prevent 1 Wound a unit would take in combat, or 1 point of Integrity loss from an attack, a smaller version of what a Jack or Queen of Diamonds does.
+
+**Rank tells you the Cost and the Power.**
+- Number cards 2 through 10: Cost and Power both equal the number on the card.
+- Ace: Cost 1, Power 1.
+- Jack, Queen, King: Cost 4. Power and effect come from the Command Table your group agrees on before playing (see Face Cards below).
+
+## Flow: Your Resource
+
+Flow is what you spend to play cards.
+
+- At the start of your turn, you gain 3 Flow. This is your base income. Unspent Flow doesn't expire; it carries over between turns, including into your opponent's turn, so you can hold Flow back specifically to pay for a Reaction later. Your Flow total is capped at 15 at all times; any gain past that is lost.
+- Reserve: before spending on anything else this turn, set aside 4 Flow for each Jack, Queen, or King of Diamonds you're holding in hand. That Flow is still yours; it's simply off-limits to your own plays this turn, so it's there if you need to react on your opponent's turn.
+- Every time either player's Integrity drops by 5 (from 20 to 15, 15 to 10, and so on), both players' base income permanently goes up by 1, to a maximum of 7.
+- If you need more Flow than your income gives you, discard a card from your hand instead of playing it. Its Flow Value is added to your pool:
+  - Cost 1 to 3: worth 0 Flow.
+  - Cost 4 to 7: worth 1 Flow.
+  - Cost 8 to 10: worth 2 Flow.
+
+Every card in your hand is useful two ways: play it, or burn it for Flow.
+
+## Playing a Turn
+
+1. **Start of turn.** Gain your Flow for the turn. Turn all your Committed cards back to Ready.
+2. **Main phase.** Play Assets, play Hearts, spend or pitch cards for Flow, and Commit Units to attack.
+3. **End of turn.** If you have more than 7 cards in hand, discard down to 7.
+
+Attacking or playing a card always opens a moment where your opponent can respond. See Reactions below.
+
+## Attacking
+
+- To attack, Commit one of your Ready Spades units. It now points at your opponent's Integrity.
+- Your opponent may block with any of their Spades units, whether Ready or Committed. Blocking Commits it, so it can't block again until it Readies at the start of its controller's next turn.
+- If blocked: both units deal Wounds to each other equal to their own Power. Place Wound tokens on each card. If a card's Wounds ever equal or exceed its Power, it dies and goes to the discard pile.
+- If unblocked: your opponent loses Integrity tokens equal to your unit's Power.
+
+You can attack with as many Ready units as you have Flow and hand size to support in a single turn.
+
+## Reactions
+
+Diamonds are the only cards you can play outside your own turn. The moment anyone declares an attack or plays a card, either player may respond with a Diamond. Responses can be answered by more responses. Once both players pass in a row, everything resolves in the reverse order it was played, last one first.
+
+## Face Cards: Jack, Queen, King
+
+Face cards are the strongest asset in each suit. Every face card costs 4 Flow to play, regardless of rank. Structures and Events have no Power since they never fight; only Units do.
+
+| Card | Type | Trigger | Effect |
+|---|---|---|---|
+| Jack of Spades | Unit, Power 3 | Blocks or is blocked | Deals its Wounds first. If that kills the other unit, it takes no Wounds back. |
+| Queen of Spades | Unit, Power 4 | Is blocked | Any Power left over after killing the blocker hits the opponent's Integrity instead. |
+| King of Spades | Unit, Power 5 | Always on | Can only be blocked by a unit with Power 5 or higher. |
+| Jack of Clubs | Structure | You pitch a card | Gain 1 extra Flow. |
+| Queen of Clubs | Structure | You play your first Unit each turn | That Unit costs 1 less Flow. |
+| King of Clubs | Structure | You would lose Integrity | Reduce that loss by 1. You still lose at least 1. |
+| Jack of Hearts | Event | On play | Return one card of your choice from your discard pile to your hand. |
+| Queen of Hearts | Event | On play | Gain 3 Integrity. |
+| King of Hearts | Event | On play | Ready one of your Committed units. |
+| Jack of Diamonds | Reaction | One of your units blocks or is blocked | That unit takes no Wounds this combat. |
+| Queen of Diamonds | Reaction | You would lose Integrity from an unblocked attack | Prevent that loss entirely. |
+| King of Diamonds | Reaction | Your opponent plays a card | They must pay 2 more Flow or the card doesn't resolve. |
+
+## Jokers and Alignment
+
+- **Alignment.** Before the match, name one suit as your Alignment. Cards of that suit cost you 1 less Flow to pitch, and cost you 1 less Flow to play, for the rest of the match.
+- **Signature.** Before the match, pick one ability from your group's Signature list for your joker. Your joker enters play as a Cost 0 Unit with Power 2, carrying that ability, and can be played like any other Spades card.
+
+These two choices are what make your deck feel different from your opponent's, even though you're both playing with cards anyone owns.
+
+## Winning
+
+You win the moment your opponent's Integrity reaches zero, or the moment they need to draw a card and their deck is empty.
+
+## Optional Rule: Focus Deck
+
+Once you know the game well, try this before a match: each player may set aside up to 10 cards from their deck, face down and unused, before shuffling the rest. Choosing what to leave out is its own kind of strategy, even though no card ever changes what it does.
+
+## Quick Reference
+
+| Suit | Color | Type | Speed |
+|---|---|---|---|
+| Spades | Black | Unit | Your turn, attacks and blocks |
+| Clubs | Black | Structure | Your turn, stays in play |
+| Hearts | Red | Event | Your turn only |
+| Diamonds | Red | Reaction | Any time |
+
+| Rank | Cost | Power |
+|---|---|---|
+| Ace | 1 | 1 |
+| 2 to 10 | equal to rank | equal to rank |
+| J, Q, K | 4 | see Face Cards section |
+
+| Cost | Flow Value when pitched |
+|---|---|
+| 1 to 3 | 0 |
+| 4 to 7 | 1 |
+| 8 to 10 | 2 |
+
+Base Flow: 3, +1 for every 5 Integrity either player loses, capped at 7.
+
+## Design Notes
+
+A few choices in this document exist for specific reasons. Worth knowing if you're tuning the game further, or just curious why the numbers are what they are.
+
+**Alignment discounts both playing and pitching a card of your chosen suit.** A discount that only applied to pitching would reward aligning with a suit you don't actually intend to play as its role, the opposite of what Alignment is for. Discounting both keeps the incentive pointed at "play the suit you committed to."
+
+**Reserve exists because a Reaction is only as good as the Flow you have on your opponent's turn.** Flow you gain on your own turn is easy to spend down to zero before it's ever needed. Reserve sets aside exactly enough for any Diamond face card in your hand, no more, so holding a Reaction doesn't quietly cost you the ability to ever use it.
+
+**Clubs, Hearts, and Diamonds all do something even as plain number cards, not just as face cards.** A vanilla 6 of Clubs, Hearts, or Diamonds carries a small baseline effect of its own suit (income, healing, or damage prevention), on top of whatever the Jack, Queen, or King of that suit does. Without this, two-thirds of those three suits would be strictly better pitched than played, which undercuts the "every card is useful two ways" promise the Flow section makes for the whole deck.
+
+**The baseline numbers for Hearts and Diamonds are deliberately small (1 point), not zero and not dramatic.** They exist to stop a numbered card from being dead weight, not to make a numbered card compete with a face card. If you want numbered Hearts and Diamonds to carry more tactical weight, raising this number is the lever to pull; just isolate the change per suit when you test it, since Hearts and Diamonds don't scale identically.
+
+**Spades stays the strongest suit on purpose.** Units are the only cards that can attack, so a Spades-heavy hand should out-fight a hand leaning on Structures, Events, and Reactions alone. That asymmetry is intentional; Table Stakes isn't meant to make all four suits equally good at winning, only equally worth having in your hand.
+
+**The second player draws one extra card.** Whoever attacks first keeps a standing tempo lead in a race-based game like this one. A single extra card is a light correction that closes most of that gap without adding a new mechanic to track.
+
+**Deck-out is a backstop, not a target.** Most games end on Integrity long before either deck runs low. That's fine: deck-out exists to guarantee an extended, defensive standoff still ends in a winner, not to be a second win condition worth building toward.
+
+---
+
+TABLE STAKES
+
+© 2026 Roberto Bisceglie
+
+This work is licensed under Creative Commons Attribution-ShareAlike 4.0 International. To view a copy of this license, visit <https://creativecommons.org/licenses/by-sa/4.0/>

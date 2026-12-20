@@ -1,0 +1,164 @@
+---
+title: "Rank & File"
+author: Roberto Bisceglie
+format:
+  html: {}
+  typst:
+    fontsize: 11pt
+  epub: default
+  odt: default
+  gfm: default
+---
+
+**2 players** / A chess set and two six-sided dice
+
+> **Design draft** · Repeated activations and melee without movement are unresolved.
+
+**A skirmish game for two players**
+Components: a standard chessboard, one set of chess pieces, two d6
+License: CC BY-SA 4.0
+
+---
+
+## Components
+
+A standard chessboard (8x8), a complete set of chess pieces (two colors), two six-sided dice (d6).
+
+---
+
+## Building a Warband
+
+Each player builds their warband before the game by spending **15 points**. The King is free and mandatory.
+
+You cannot field more pieces than a single physical set contains: at most 1 Queen, 2 Rooks, 2 Bishops, 2 Knights, 8 Pawns.
+
+---
+
+## Unit Profiles
+
+| Piece | MOV | ATK | DEF | Cost | Trait |
+|---|---|---|---|---|---|
+| Pawn | 2 | 1 | 1 | 1 | Phalanx |
+| Knight | 3 | 2 | 1 | 3 | Leap |
+| Bishop | 2 | 1 | 1 | 3 | Shot |
+| Rook | 1 | 2 | 3 | 4 | Plate |
+| Queen | 3 | 3 | 1 | 5 | (none) |
+| King | 1 | 2 | 2 | free | Command |
+
+---
+
+## Traits
+
+**Phalanx (Pawn).** The Pawn gains +1 ATK when attacking if it is adjacent, in any direction, to an allied Pawn.
+
+**Leap (Knight).** During movement, the Knight may pass through occupied squares without effect.
+
+**Shot (Bishop).** As an action, instead of a melee attack, the Bishop may make a ranged attack. See Ranged Attack below.
+
+**Plate (Rook).** When the Rook is the defender in combat, it wins ties. This overrides the general rule (attacker wins ties).
+
+**Command (King).** All allied pieces within 2 squares of the King, including diagonals, gain +1 ATK and +1 DEF. The King benefits from its own trait.
+
+---
+
+## Deployment
+
+Players choose opposite sides of the board. Each player places their pieces anywhere within the first two ranks on their side, in any order. The loser of the previous game deploys first; for the first game, roll 1d6.
+
+---
+
+## Turn Sequence
+
+The game is played in rounds. Each round proceeds as follows:
+
+**1. Initiative.** Both players roll 1d6. The higher result chooses who activates the first piece of the round. On a tie, reroll.
+
+**2. Alternating Activations.** The player who won initiative activates a piece, then the opponent activates one, and so on. On your turn you may declare pass instead of activating. The round ends when both players pass in sequence.
+
+**3. New Round.** Return to the Initiative phase.
+
+---
+
+## Activating a Piece
+
+When you activate a piece, perform one or both of the following in order:
+
+1. **Move**: move the piece up to its MOV value in squares.
+2. **Act**: make a melee attack or use the Bishop's Shot.
+
+You may move without acting, act without moving, or do both.
+
+---
+
+## Movement
+
+Move the piece up to its MOV value in squares, one at a time. Movement may combine orthogonal and diagonal directions in any sequence.
+
+- You cannot pass through squares occupied by any piece, allied or enemy. The Knight is the only exception.
+- You cannot enter a square occupied by an allied piece.
+- Entering a square occupied by an enemy piece ends movement and triggers melee combat. You cannot continue moving after combat.
+
+---
+
+## Melee Combat
+
+When a piece enters an enemy's square, resolve combat:
+
+1. The attacker rolls 1d6 and adds their ATK value.
+2. The defender rolls 1d6 and adds their DEF value.
+3. The higher result wins. On a tie, the attacker wins (except the Rook when defending, see Plate).
+4. The loser is removed from the board.
+5. If the attacker wins, it occupies the square. If the defender wins, it stays in place and the attacker is removed.
+
+---
+
+## Ranged Attack
+
+As an action, instead of melee, the Bishop may attack at range:
+
+1. Choose a target along a clear diagonal within 2 squares of the Bishop. The path must be free of intervening pieces.
+2. The Bishop rolls 1d6 and adds ATK. The target rolls 1d6 and adds DEF.
+3. If the Bishop wins, the target is eliminated.
+4. If the target wins or ties, the shot misses. The Bishop suffers no consequences.
+
+The Bishop does not move when using this action.
+
+---
+
+## Terrain
+
+**Dark square.** When a piece on a dark square is attacked, in melee or by ranged attack, it gains +1 DEF.
+
+---
+
+## Victory
+
+**You win by eliminating the opposing King.**
+
+**Promotion.** A Pawn that reaches the far rank (the eighth row counting from the controlling player's side) is removed and replaced by any previously eliminated allied piece, chosen by that player. If no allied piece has been eliminated yet, the Pawn remains on the rank in a state of suspended promotion: it cannot move, but it is not eliminated. The moment any allied piece is eliminated, that piece is immediately placed on the waiting Pawn's square in its stead. If the waiting Pawn is eliminated before this happens, the promotion is lost.
+
+---
+
+## Example Warbands
+
+**Aggressive** (15 points)
+King + Queen (5) + Rook (4) + Knight (3) + Knight (3)
+
+**Balanced** (15 points)
+King + Queen (5) + Rook (4) + Knight (3) + 3 Pawns (3)
+
+**Phalanx** (15 points)
+King + Bishop (3) + Bishop (3) + Rook (4) + 5 Pawns (5)
+
+**Ranged** (15 points)
+King + Bishop (3) + Bishop (3) + Knight (3) + Knight (3) + 3 Pawns (3)
+
+---
+
+---
+
+RANK & FILE
+
+© 2026 Roberto Bisceglie
+
+This work is licensed under Creative Commons Attribution-ShareAlike 4.0 International. To view a copy of this license, visit <https://creativecommons.org/licenses/by-sa/4.0/>

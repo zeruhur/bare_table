@@ -1,0 +1,425 @@
+---
+title: "Guidelines for Designers"
+author: Roberto Bisceglie
+format:
+  html: {}
+  typst:
+    fontsize: 11pt
+  epub: default
+  odt: default
+  gfm: default
+---
+
+Bare Table games are designed around familiar, generic, and replaceable components.
+
+They may use dice, playing cards, coins, pawns, paper, pencils, household objects, or digital tools whose functions are not controlled by a particular publisher or service. They may reinterpret existing forms or create entirely new ones.
+
+The goal is not simply to make games with fewer components.
+
+The goal is to make games that do not depend on ownership of a particular product.
+
+These guidelines are not a competition in minimalism. A game does not become more worthy because it uses one card instead of ten, or no board instead of a small one. Restraint matters only when it serves the experience.
+
+Nor must every game be playable by every person in every circumstance. A designer may establish whatever materials, abilities, space, time, or number of players the design genuinely requires.
+
+A Bare Table game asks for what it needs, but does not make those needs proprietary.
+
+---
+
+## 1. Begin with what is available
+
+Design for components that the intended players can reasonably find, borrow, replace, reproduce, or improvise.
+
+There is no single set of objects common to every household, culture, or region. A standard deck of cards may be familiar in one place and unusual in another. Coins, stones, buttons, seeds, sticks, paper scraps, or digital substitutes may be more accessible elsewhere.
+
+Do not assume that your own surroundings are universal.
+
+Name the materials the game requires, but also consider the people and circumstances for which those materials are actually common.
+
+“Common” does not mean merely popular among a specialist audience. A component is common in the sense intended here when it is:
+
+* generic rather than unique to the game;
+* reasonably available within the game’s stated context;
+* replaceable without access to the original publisher;
+* reproducible or improvisable when lost;
+* not used to control access to the game.
+
+Digital tools may also count as common components. A timer, calculator, spreadsheet, shared text document, or generic random-number generator may be familiar and replaceable within many contexts.
+
+What matters is not whether a tool is physical or digital.
+
+What matters is whether its function can be performed without dependence on one particular application, platform, website, account, or company.
+
+---
+
+## 2. Avoid unnecessary proprietary components
+
+A Bare Table game should not depend on a unique commercial object when a generic or readily improvised object can perform the same function.
+
+Custom cards, boards, pawns, dice, screens, and tokens may improve presentation or convenience. They may be offered as optional accessories. They should not be the only way to play.
+
+The complete game should remain playable without purchasing a specific physical product beyond the rules themselves.
+
+A useful question is:
+
+**Does this component create a necessary form of play, or merely package a function that an ordinary object could already perform?**
+
+A proprietary component may be justified when its physical qualities create an experience that cannot reasonably be reproduced by common materials. In that case, the game may be worthwhile, elegant, and accessible in other ways—but it may not belong under the Bare Table name.
+
+Bare Table is a particular design commitment, not a judgment on every other kind of game.
+
+---
+
+## 3. Make replacement possible
+
+A Bare Table component should not become irreplaceable merely because the original copy has been lost, damaged, or left behind.
+
+Where practical, explain how players can replace it.
+
+If the game uses pawns, coins, buttons, stones, or marked scraps of paper may serve. If it requires a random number within a stated range, another die, numbered tokens, cards, or a generic digital randomizer may work. If a board records ordinary positions or relationships, players may be able to redraw it.
+
+Replacement should preserve the qualities the design actually needs.
+
+A replacement for a hidden card must remain hidden. A replacement for a randomizer must preserve the required range and distribution. A replacement for a pawn must make position or ownership clear.
+
+Not every component needs an equivalent.
+
+A game may require playing cards because drawing, holding, arranging, revealing, and exchanging cards are part of its design. It may require physical movement, written language, secrecy, memory, or simultaneous action. The designer is not required to redesign the game around the absence of its defining features.
+
+State the minimum requirements honestly.
+
+Make components replaceable where they can be replaced without turning the game into another game.
+
+The aim is resilience, not universality.
+
+
+---
+
+## 4. Let every component carry meaning
+
+Common components should not be treated as neutral containers for rules.
+
+A card can be drawn, held, revealed, exchanged, arranged, remembered, or discarded. A die can be rolled, placed, rotated, stacked, compared, or spent. A pawn can represent location, ownership, allegiance, progress, danger, or possibility.
+
+Digital components also have distinct qualities. A shared document can preserve a collective record. A timer can create pressure. A spreadsheet can calculate, sort, conceal, or reveal information. A messaging system can separate players across distance or time.
+
+Design from the physical, digital, and cultural qualities of the component.
+
+Do not use a deck of cards merely because it is available if the game ignores everything that makes cards distinct. Do not add dice simply because rolling them is familiar. Do not require a digital tool when paper could perform the same task more clearly.
+
+Material restraint should create focus.
+
+Every component should have a reason to be present, and every manipulation should contribute to the experience of play.
+
+---
+
+## 5. Prefer depth over quantity
+
+Bare Table is not defined by low component counts alone.
+
+A small number of objects can create many states, decisions, relationships, and interpretations. Seek depth through interaction rather than through accumulation.
+
+Before adding another component, ask whether the same possibility could emerge from:
+
+* a new relationship between existing components;
+* a change in position, orientation, ownership, or visibility;
+* a new use for an existing action;
+* a rule that transforms meaning rather than adding material.
+
+Do not remove components at the expense of clarity or usability. Minimalism that forces players to remember excessive information has merely moved the burden from the table to the players.
+
+Use as little as the game needs, not as little as possible.
+
+---
+
+## 6. Keep the game independent
+
+The game should exist in its rules, not inside an unavailable accessory or a service controlled by someone else.
+
+The concern is not with digital tools in general. A game may require a generic digital function when equivalent tools are widely available and interchangeable.
+
+A game might reasonably ask players to use:
+
+* a timer;
+* a calculator;
+* a spreadsheet;
+* a shared editable document;
+* a camera;
+* a messaging service;
+* a generic random-number generator.
+
+It should not require one particular provider unless another tool can perform the same function without changing the game.
+
+A Bare Table game should not depend on:
+
+* a proprietary application;
+* a mandatory online account tied to one service;
+* a subscription;
+* collectible or randomly distributed content;
+* a particular website containing essential procedures;
+* a remote server whose loss would make the game unplayable;
+* an expansion needed to complete the basic experience.
+
+Optional digital tools may support or improve play. A particular app or website may provide convenience, automation, presentation, or additional material.
+
+But every game-specific procedure and every piece of information essential to play should remain available in the rules.
+
+Players should be able to preserve, teach, and play the game even if its publisher, website, application, or preferred platform disappears.
+
+---
+
+## 7. Test the ordinary version
+
+Test the game using the materials that the rules actually promise.
+
+Do not rely only on polished prototypes, custom card layouts, professionally manufactured pieces, ideal lighting, reliable connectivity, current software, or large tables.
+
+Play with borrowed dice, handwritten cards, mismatched coins, improvised pawns, limited space, and substitute digital tools. Remove a component and follow your own substitution instructions. Replace the recommended application with a generic equivalent. Ask new players to prepare the game without your help.
+
+Observe where ordinary materials create confusion.
+
+Can players distinguish pieces clearly? Can they reconstruct the play area? Can they shuffle, hold, move, read, or remember what the game requires? Can they identify the required function of a digital tool and replace it? Does the game still work when its components are imperfect?
+
+The improvised version is not merely a backup.
+
+It is part of the design.
+
+---
+
+## 8. State what the game requires
+
+Every game makes demands of its players.
+
+It may require particular components, a certain number of people, enough space, uninterrupted time, literacy, memory, secrecy, dexterity, calculation, improvisation, access to a device, or familiarity with an existing form of play.
+
+These demands are part of the design.
+
+State them clearly.
+
+Bare Table does not require a game to eliminate every obstacle or accommodate every possible player. It requires the designer to distinguish between what the game genuinely needs and what has been added merely to bind it to a product.
+
+A difficult game may be Bare Table.
+
+A complex game may be Bare Table.
+
+A game with specific physical or intellectual requirements may be Bare Table.
+
+Its requirements should be honest, intentional, and supported by components that players can obtain without entering a proprietary system.
+
+
+---
+
+## 9. Design for teaching and transmission
+
+A Bare Table game should be able to travel from one group to another.
+
+Make its central procedure easy to identify. Separate essential rules from examples, variants, commentary, and advanced options. Provide a clear explanation of setup, play, and conclusion.
+
+Consider how the game might be taught aloud, remembered after the rules are put away, or reconstructed by players who encountered it only once.
+
+This does not mean every game must be simple.
+
+Complexity may be part of the intended experience. But complexity should arise from meaningful choices and relationships, not from preventable obscurity.
+
+A game that can be taught becomes part of a community’s shared repertoire.
+
+---
+
+## 10. Treat familiar forms as design material
+
+Traditional games, public-domain games, and familiar structures are not exhausted.
+
+They can be examined, transformed, combined, reversed, challenged, and placed in new contexts. Reimagining an old form is a way of discovering what that form assumes and what else it might become.
+
+Knowing where a game comes from is part of understanding what it does. A designer who has traced a structure to its sources is better equipped to transform it with intention rather than merely repeat what already exists.
+
+Where a design draws recognizably from a particular game, tradition, designer, or community, name that influence when it can reasonably be identified.
+
+Acknowledging a source tells players something true about the work. It also allows those who recognize the influence to follow the thread further.
+
+Transformation is more interesting when it knows what it is transforming.
+
+---
+
+## 11. Make adaptation possible
+
+Players will change the game.
+
+They will substitute components, alter procedures, invent variants, translate terminology, shorten sessions, combine rules, replace tools, and teach it differently from how you intended.
+
+Design with that reality in mind.
+
+Make clear which rules are structural and which are flexible. Explain what a procedure accomplishes, not only how it is performed. Where useful, offer principles for creating variants rather than attempting to anticipate every possible modification.
+
+A resilient game can survive contact with different tables.
+
+The designer creates a form for play, not a claim of permanent control over it.
+
+---
+
+## 12. Let the game outlive the product
+
+A Bare Table game may be sold.
+
+It may have a printed edition, commissioned art, custom components, careful production, or a deluxe form. These things may make the game easier to learn, more pleasant to use, or more desirable to own.
+
+But the product is not the game.
+
+The game exists in the rules, the relationships between its components, and the practice passed from one group to another.
+
+A commercial edition may support that practice. It should not contain it so completely that the game disappears when the edition becomes unavailable.
+
+Players may lose pieces, copy procedures by hand, replace the original materials, teach the game without its book, and remake it for another table.
+
+This is not damage to the game.
+
+It is how the game remains alive.
+
+
+---
+
+## 13. Offer more than you require
+
+A Bare Table game should aim for generosity.
+
+It should create more possibility than its material demands appear to promise: more decisions, more stories, more strategies, more discoveries, more occasions for play.
+
+This is not measured by length, replayability, or the number of mechanisms alone.
+
+It is measured by the relationship between what players must bring and what the game allows them to experience.
+
+Ask little of the table.
+
+Do much with what is there.
+
+---
+
+# Using the Bare Table Name
+
+A game may be described as a Bare Table game when it meets all of the following commitments.
+
+## 1. Its essential components are common within a stated context
+
+They are generic, reasonably available to the intended players, or readily reproduced or improvised without access to the publisher.
+
+“Common” may refer to physical or digital materials, but not merely to specialist ownership or market popularity.
+
+## 2. It does not depend on a particular proprietary tool
+
+No specific commercial object, application, platform, account, website, server, subscription, or expansion is required for the game to function.
+
+A generic function may be required when equivalent tools can perform it.
+
+## 3. Practical substitutions are explained
+
+The rules identify reasonable replacements for components that may be lost, unavailable, unfamiliar, or inaccessible.
+
+Substitution is not required where the component is already generic and universally interchangeable within the game’s stated context, but it should be addressed wherever uncertainty is likely.
+
+## 4. Common components are part of the design
+
+Their use is intentional rather than incidental.
+
+The game draws meaning, structure, usability, resilience, or accessibility from the components it chooses.
+
+## 5. The rules preserve the complete playable game
+
+The rules contain every game-specific procedure and all information necessary to play with the stated components.
+
+Optional products and tools may automate, illustrate, expand, or enhance the experience. They do not contain an essential part of the basic game that cannot be recovered elsewhere.
+
+A game does not cease to belong because it is sold, beautifully produced, or accompanied by custom components.
+
+It ceases to belong when the product becomes the only place where the game can live.
+
+Bare Table is not a seal of moral purity.
+
+It is a design commitment.
+
+---
+
+# The Bare Table Principle
+
+**No essential part of play should be locked inside an unnecessary object.**
+
+Use what is available.
+
+Make every component matter.
+
+Leave the ground open.
+
+---
+
+# Appendix A: Designer’s Review
+
+This review is a practical checklist, not an additional set of requirements. Use it while designing, testing, or preparing to describe a game as Bare Table.
+
+## Materials
+
+* Are the essential components generic and reasonably available within the game’s stated context?
+* Can they be found, borrowed, reproduced, or improvised without access to the publisher?
+* Have you confused specialist ownership with genuine availability?
+* Are any custom components necessary only because the rules were designed around the product?
+
+## Digital Tools
+
+* Does the game require a digital function, or one particular digital service?
+* Could another timer, calculator, spreadsheet, document platform, messaging service, or randomizer perform the same function?
+* Are all game-specific procedures preserved outside the recommended tool?
+* Would the game remain playable if the preferred website, application, or platform disappeared?
+
+## Purpose
+
+* Does every component create meaningful play?
+* Does the design use the distinctive qualities of its components?
+* Could the same experience be produced with fewer, simpler, or more replaceable materials?
+* Would removing a component improve the design, or merely make it harder to use?
+
+## Substitution
+
+* Are likely substitutions explained clearly?
+* Do replacements preserve the necessary qualities of the original components?
+* Have digital and physical alternatives both been considered where appropriate?
+* Can players tell which parts of the game are flexible and which must remain structurally unchanged?
+
+## Independence
+
+* Can the complete basic game be played without a proprietary accessory, mandatory account, subscription, server, or expansion?
+* Do the rules contain every game-specific procedure and all essential information?
+* Will players still be able to play if the original product is no longer available?
+
+## Requirements
+
+* Does the game clearly state the components it requires?
+* Are those components generic and independently obtainable?
+* Are the game’s requirements part of the intended design?
+* Have product requirements been mistaken for design requirements?
+* Can the game’s essential components be replaced when lost or unavailable?
+* Would a proposed replacement preserve the qualities the game actually uses?
+* Have you avoided promising that the game is suitable for everyone?
+
+## Testing
+
+* Has the game been tested with ordinary and improvised materials?
+* Have substitution rules been tested rather than merely suggested?
+* Has any required digital function been tested with more than one tool?
+* Can players set up, teach, and play the game without the designer present?
+
+## Inheritance
+
+* Does the game draw from an existing tradition, structure, designer, or identifiable source?
+* Has that influence been investigated and understood?
+* Is it acknowledged where appropriate?
+* Does the design meaningfully transform what it borrows?
+
+## Transmission
+
+* Can the game be explained, carried, reconstructed, adapted, and shared?
+* Can players understand what its procedures accomplish?
+* Can it survive changes in materials, tools, language, place, or teaching style?
+* Does the game belong only to its product, or can it live beyond it?
+
+---
+
+
+This work is licensed under Creative Commons Attribution-ShareAlike 4.0 International. To view a copy of this license, visit <https://creativecommons.org/licenses/by-sa/4.0/>

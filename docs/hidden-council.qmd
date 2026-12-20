@@ -1,0 +1,141 @@
+---
+title: "Hidden Council"
+author: Roberto Bisceglie
+format:
+  html: {}
+  typst:
+    fontsize: 11pt
+  epub: default
+  odt: default
+  gfm: default
+---
+
+**2 players · 20–40 min** / One standard deck and twelve spaces
+
+> **Design draft** · The stalemate condition needs revision. References to Foggy Maze refer to Fog.
+
+
+
+## The Idea
+
+Twelve spaces in a loop, each hiding a small stack of face-down cards — a shadow council you can't see into except in pieces. You're each hunting for two particular kinds of hidden card, matching a secret agenda only you know. Sowing shuffles the council around blind. Searching shows you a space in full, but shows your opponent too.
+
+Like SOWN GROUND, this reworks the mancala family of sowing games. Where SOWN GROUND replaced mancala's personal-store scoring with area control, HIDDEN COUNCIL replaces its identical, anonymous seeds with a standard deck's suits and ranks — turning the same sowing action into a vehicle for hidden information instead of open resource movement. The secret suit-and-parity target also borrows directly from this project's own FOG, applied here to a moving board instead of a sliding one.
+
+---
+
+## Components
+
+- Twelve spaces arranged in a single loop.
+- One standard 52-card deck (no jokers needed).
+
+### Substitutions
+
+- **The board.** Any twelve containers arranged in a ring or line: an egg carton (its two rows of six read as one loop, bending at both ends), twelve small bowls or envelopes, or twelve boxes drawn on paper. What it must preserve: twelve distinct spaces, in a fixed order, each capable of holding a face-down stack that stays concealed until deliberately revealed.
+- **The deck.** Any standard deck works; a second deck with the jokers removed is fine too. What it must preserve: 52 unique cards sortable by suit and by an odd/even split of rank, and the ability to sit face-down without anyone seeing the front.
+
+No randomizer beyond the deck is needed — see Design Notes.
+
+---
+
+## Card Parity
+
+This applies throughout the game:
+
+**Odd:** A 3 5 7 9 J K
+**Even:** 2 4 6 8 10 Q
+
+---
+
+## Setup
+
+1. Shuffle the deck.
+2. **Determine first player.** Each player draws one card and shows it (aces high). Higher rank goes first; on a tie, reshuffle both cards in and redraw. Return both drawn cards to the deck and reshuffle again before dealing.
+3. Deal 4 cards face-down into each of the twelve spaces (48 cards placed).
+4. Deal the 2 remaining cards face-down to each player. Look at your own privately — these are your secret objectives. Keep them hidden from your opponent for the whole game.
+
+An objective defines a suit and a parity, not an exact card: a 7♥ objective means *any* odd heart (A 3 5 7 9 J K of Hearts) satisfies it, not specifically the 7.
+
+---
+
+## Turn Structure
+
+On your turn, take exactly one of these two actions.
+
+### Sow
+
+1. Choose any space that isn't empty.
+2. Pick up every card in it, face-down, into your hand.
+3. Privately look at **exactly one** card of your choice from what you picked up. Leave the rest unseen, even to yourself.
+4. Moving one space at a time around the loop in a fixed direction (agree on this before the match and keep it consistent), place one card from your hand face-down into each following space. You choose which card goes into which space, including the one you looked at.
+5. If your hand empties before you loop back to where you started, stop there. If you loop all the way around, keep going, including back into the space you took from.
+
+### Search
+
+1. Choose any space that isn't empty and turn every card in it face-up, visible to both players.
+2. Check whether any revealed card matches one of your remaining objectives (same suit **and** same parity).
+3. If so, choose one matching card: remove it from the game entirely, and discard the objective it fulfilled.
+4. Whether or not you found a match, turn every card in that space back face-down. The cards themselves are hidden again — but both players now remember what was there, at least until sowing mixes it elsewhere.
+
+---
+
+## Winning
+
+The first player to fulfill both of their objectives wins immediately.
+
+**Stalemate backstop.** If every space is empty on your turn, the game ends at once: whoever has fulfilled more objectives wins; a full tie is a draw.
+
+---
+
+## Variants (flexible — adjust freely)
+
+- **Peek Two.** Look at 2 cards instead of 1 when sowing. Gentler, more solvable, good for a first game.
+- **Open Council.** Deal objectives face-up on the table instead of secretly. Removes the deduction layer entirely and turns this into a pure spatial-timing puzzle — a good way to teach the sowing procedure before adding hidden information.
+- **Three Objectives.** Deal 3 objectives per player instead of 2 (draw from a second deck, or accept a longer game with fewer cards left on the board). Untested — expect to need to rebalance space count or per-space starting cards alongside this.
+
+---
+
+## What's Structural
+
+These hold regardless of variant: twelve fixed spaces in a loop, one card per space per sow step, exactly one private peek per sow (unless varied), suit-and-parity as the only match condition, and searching as a full public reveal rather than a private one.
+
+Objective count, peek count, and player count are all adjustable without breaking the core procedure.
+
+---
+
+## Accessibility Notes
+
+This design leans on: reading and recognizing standard card suits and ranks, memory (players must recall what they've seen searched, unaided, sometimes many turns later), hidden information and light bluffing, and enough table space for twelve visible piles at once. There's no color-only distinction to worry about — suits are already differentiated by symbol, not just color, on a standard deck.
+
+---
+
+## Design Notes
+
+**No separate randomizer was added.** A shuffled deck already provides fair, unpredictable ordering, and the draw-off resolves first-player without a coin. Introducing a die or coin on top of a card deck would have been a component doing a job the deck already does.
+
+**Searching reveals to everyone, not just the searcher.** A private peek at a space would have let a player quietly self-inform without ever tipping off their opponent, which removes the entire risk side of the deduction game. Making it public keeps searching a genuine gamble: information for you, information for them.
+
+**There is no explicit rule to "forget" what a search revealed.** Real players simply won't remember everything perfectly for the whole game, and cards that get swept up in later sowing genuinely do scatter to places nobody tracked. The natural imperfection of memory, plus the physical churn of sowing, does the work that an artificial reset rule would otherwise need to do.
+
+**Exactly one peek per sow, not full visibility of your own pickup.** Letting the mover see everything they just picked up would mean every sow doubles as a full information dump, and searching would stop mattering. Limiting it to one card keeps even your own moves partially blind.
+
+**This is a first draft, not a tuned result.** Two objectives per player, four starting cards per space, and a one-card peek are reasonable starting numbers borrowed from FOG's own objective math, not numbers verified through repeated play. If matches come too easily or too rarely, the objective count and peek count are the first levers to adjust.
+
+---
+
+## Quick Reference
+
+| Action | Effect |
+|---|---|
+| Sow a non-empty space | Pick up all its cards, look at 1 privately, place one card face-down per following space, your choice of order |
+| Search a non-empty space | Reveal all its cards to both players; claim one matching your objective if present, then re-hide the space |
+| Both objectives fulfilled | Immediate win |
+| Every space empty on your turn | Game ends — more objectives fulfilled wins, tie is a draw |
+
+---
+
+HIDDEN COUNCIL
+
+© 2026 Roberto Bisceglie
+
+This work is licensed under Creative Commons Attribution-ShareAlike 4.0 International. To view a copy of this license, visit <https://creativecommons.org/licenses/by-sa/4.0/>

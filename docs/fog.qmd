@@ -1,0 +1,157 @@
+---
+title: "Fog"
+author: Roberto Bisceglie
+format:
+  html: {}
+  typst:
+    fontsize: 11pt
+  epub: default
+  odt: default
+  gfm: default
+---
+
+**2–4 players · 30–60 min** / One standard deck, pawns, markers and a 6 × 6 grid
+
+> **Design draft** · Movement from a face-down card and the competitive variant are under review.
+
+
+
+## The Idea
+
+The table is a covered labyrinth. Cards form the corridors, but you cannot see what lies beyond the fog until you step into it. You need to reach three secret objectives: positions on the grid that satisfy conditions only you know about.
+
+---
+
+## Components
+
+- 1 standard 52-card deck (no jokers)
+- 1 pawn per player (coins, cubes, anything distinct)
+- Tokens to mark claimed cells (coins, discs)
+- A sheet of graph paper or tape on the table to define the 6x6 grid
+
+---
+
+## Card Parity
+
+This rule applies throughout the game. Memorize it or keep it written nearby.
+
+**Odd:** A 3 5 7 9 J K
+
+**Even:** 2 4 6 8 10 Q
+
+---
+
+## Setup
+
+**1.** Shuffle all 52 cards and lay **36 cards face-down** in a 6x6 grid. Number the rows 1-6 from top; label the columns A-F from left.
+
+**2.** Keep **1 card face-down** outside the grid as the free card.
+
+**3.** From the **15 remaining cards**, each player draws **3 cards** as their secret objectives: look at them, memorize them, and keep them face-down in hand. Undealt cards are discarded face-down without looking at them.
+
+**4.** Reveal the 4 corner cards of the grid (cells 1A, 1F, 6A, 6F).
+
+**5.** Each player places their pawn on a corner of their choice. With 2 players, diagonally opposite corners are required. Determine the first player randomly.
+
+---
+
+## Card Connection
+
+Two adjacent revealed cards are **connected** (a passage exists between them) if they share:
+
+- the same **suit** (♥ ♦ ♠ ♣), **or**
+- the same **value parity** (both even, or both odd)
+
+If they share neither suit nor parity, there is a **wall** between them: it cannot be crossed.
+
+---
+
+## Turn Structure
+
+Each turn proceeds through three phases in the order listed.
+
+---
+
+### Phase 1 - Insert
+
+Choose a row or column and a side to enter from. Slide the free card (face-down) in from that side: all cards in that row or column shift one position, and the card at the opposite end is expelled from the grid, becoming the new free card for the next turn.
+
+**Insertion rules:**
+
+- **No-reversal rule.** You cannot insert the free card from the same side from which the previous free card was expelled. If last turn a card exited from the right side of row 3, you cannot use that side as your entry point this turn. You may, however, insert into row 3 from the left side, or anywhere else.
+
+- **Pawns in motion.** If a pawn sits on a card that slides, the pawn slides with it. If the card under a pawn is expelled from the grid, the pawn reappears on the card that just entered from the opposite side. Pawns never leave the game.
+
+- An expelled card keeps its state: it stays face-up if it was face-up, face-down if it was face-down.
+
+---
+
+### Phase 2 - Move
+
+Move your pawn through revealed and connected cards, as many positions as you like, in any orthogonal direction (horizontal or vertical, not diagonal). Each individual step requires a connection between the card you are leaving and the card you are entering.
+
+**Final step onto a hidden card.** As the last move of your movement, you may step onto an adjacent face-down card: flip it face-up the moment your pawn lands on it. You cannot continue beyond it.
+
+You cannot pass through face-down cards, only stop on them as a final step.
+
+---
+
+### Phase 3 - Claim
+
+If the card your pawn is on is revealed and matches one of your objectives (same suit **and** same value parity), you may claim it: reveal the objective card, place a token on that cell, and discard the objective card from your hand.
+
+You may claim at most 1 objective per turn. A cell can hold only one token in total: a marked cell cannot be claimed again by any player.
+
+---
+
+## Reading Your Objectives
+
+An objective card defines the **suit** and **value parity** of your target, not an exact value.
+
+- **7♥** means: any ♥ card with an odd value (A 3 5 7 9 J K)
+- **Q♦** means: any ♦ card with an even value (2 4 6 8 10 Q)
+- **4♠** means: any ♠ card with an even value (2 4 6 8 10 Q)
+
+In a 36-card grid, each suit+parity combination has on average 4-5 valid targets. You do not need to find your exact objective card: you need to find any card of the type it represents.
+
+---
+
+## Victory
+
+The first player to claim all 3 of their objectives wins.
+
+---
+
+## Variants
+
+**Thick Fog** (longer games, more tension)
+
+Every card expelled from the grid is turned face-down before being re-inserted, regardless of its previous state. The map does not accumulate: the fog closes back in as cards circulate. The game becomes more exploratory and less deducible.
+
+**Open Labyrinth** (for learning the game or younger players)
+
+At setup, also reveal all 20 cards that form the outer border of the grid. Corridors along the edges are visible from the start; only the interior stays hidden. This reduces early frustration and speeds up first plays.
+
+**Strict Connection** (for 2 players, tactical games)
+
+Two adjacent cards are connected only if they share **both** suit and value parity. The labyrinth becomes very closed; every available passage is rare and significant.
+
+**Competitive Objectives** (recommended default for 3-4 players)
+
+In the base game, a marked cell simply blocks everyone. In this variant, blocking your opponents' targets becomes an explicit tactic: if you know or guess what others are chasing, you can get there first and shut them out. Objectives are secret, so misdirecting your movement makes sense.
+
+---
+
+## Design Notes
+
+The connection rate between adjacent cards under the base rule (same suit OR same parity) is around 60-65%. The resulting labyrinth is moderately open: the main challenge is not finding a path but knowing where to look in the fog. The Strict Connection variant drops this to around 10-15%, which is closer to the density of a traditional printed labyrinth.
+
+With 2 players and 6 objective cards in play, some suit+parity combinations may saturate near the end of the game. Worth keeping in mind if designing a 3-4 player version with a larger grid (7x7, using a partial second deck).
+
+---
+
+FOG
+
+© 2026 Roberto Bisceglie
+
+This work is licensed under Creative Commons Attribution-ShareAlike 4.0 International. To view a copy of this license, visit <https://creativecommons.org/licenses/by-sa/4.0/>
