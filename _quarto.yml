@@ -15,7 +15,9 @@ website:
         href: docs/guidelines.qmd
   page-footer:
     left: "Roberto Bisceglie · Loreseed Workshop"
-    right: "[Bare Table Manifesto](docs/manifesto.qmd)"
+    right:
+      - text: "Bare Table Manifesto"
+        href: docs/manifesto.qmd
 filters: [_extensions/gfm-callout.lua, _extensions/typst-pagebreak-h1.lua]
 format:
   html:
