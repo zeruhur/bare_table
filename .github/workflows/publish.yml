@@ -33,8 +33,34 @@ jobs:
               test -s "_site/${src%.qmd}.$ext"
             done
           done
+      - name: Validate social cards
+        run: |
+          test -s _site/assets/bare-table-social.jpg
+          for page in _site/index.html _site/docs/*.html; do
+            echo "$page"
+            grep -E 'property="og:|name="twitter:' "$page"
+            for key in og:title og:description og:url og:image twitter:card twitter:image; do
+              grep -Fq "\"$key\"" "$page"
+            done
+            grep -Fq 'https://zeruhur.icu/bare_table/assets/bare-table-social.jpg' "$page"
+          done
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
       - uses: actions/deploy-pages@v4
         id: deployment
+
+      - name: Verify published social card
+        run: |
+          base='https://zeruhur.icu/bare_table'
+          for attempt in {1..10}; do
+            if curl -fsSL --max-time 15 "$base/?check=$GITHUB_SHA-$attempt" -o /tmp/home.html &&
+               grep -Fq "$base/assets/bare-table-social.jpg" /tmp/home.html &&
+               curl -fsSL --max-time 15 "$base/assets/bare-table-social.jpg" -o /tmp/card.jpg &&
+               cmp _site/assets/bare-table-social.jpg /tmp/card.jpg; then
+              grep -E 'property="og:|name="twitter:' /tmp/home.html
+              exit 0
+            fi
+            sleep 8
+          done
+          exit 1

@@ -1,5 +1,6 @@
 ---
 title: "Rank & File"
+description: "Recruit a warband with fifteen points and defend your king in a two-player skirmish with a chess set and two dice."
 author: Roberto Bisceglie
 format:
   html: {}

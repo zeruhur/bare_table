@@ -1,5 +1,6 @@
 ---
 title: "Fog"
+description: "Explore a shifting maze of playing cards and reach three secret objectives. A game for 2–4 players."
 author: Roberto Bisceglie
 format:
   html: {}

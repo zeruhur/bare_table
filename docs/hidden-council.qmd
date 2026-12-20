@@ -1,5 +1,6 @@
 ---
 title: "Hidden Council"
+description: "Sow face-down cards and search for two secret objectives without giving too much away. A deduction game for two."
 author: Roberto Bisceglie
 format:
   html: {}

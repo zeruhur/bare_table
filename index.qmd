@@ -1,5 +1,6 @@
 ---
 pagetitle: Bare Table
+description: "Games with pieces you already own. Explore five game drafts, the Bare Table Manifesto and a guide for designers."
 page-layout: full
 toc: false
 format-links: false

@@ -1,5 +1,6 @@
 ---
 title: "Guidelines for Designers"
+description: "Thirteen guidelines, practical substitutions and a checklist for designing games with familiar, replaceable pieces."
 author: Roberto Bisceglie
 format:
   html: {}

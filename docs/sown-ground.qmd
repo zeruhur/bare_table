@@ -1,5 +1,6 @@
 ---
 title: "Sown Ground"
+description: "Choose the order in which you sow your pieces to claim territory around a loop of twelve spaces. An area control game for two."
 author: Roberto Bisceglie
 format:
   html: {}

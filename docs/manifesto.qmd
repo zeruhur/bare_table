@@ -1,5 +1,6 @@
 ---
 title: "The Bare Table Manifesto"
+description: "Why design games with ordinary pieces? A manifesto for games that people can teach, adapt and keep playing."
 author: Roberto Bisceglie
 format:
   html: {}

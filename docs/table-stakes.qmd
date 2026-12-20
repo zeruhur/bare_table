@@ -1,5 +1,6 @@
 ---
 title: "Table Stakes"
+description: "Build a force and defend your Integrity in a two-player card battle with two ordinary decks. A prototype in development."
 author: Roberto Bisceglie
 format:
   html: {}

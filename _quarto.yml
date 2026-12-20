@@ -1,10 +1,18 @@
 project:
   type: website
   output-dir: _site
+  resources: [assets/bare-table-social.jpg]
   render: [index.qmd, "docs/*.qmd"]
 website:
   title: "Bare Table"
   description: "Five games with familiar pieces and a guide to designing your own."
+  site-url: https://zeruhur.icu/bare_table/
+  image: assets/bare-table-social.jpg
+  open-graph:
+    image-alt: "Bare Table. Games with pieces you already own. An ace of diamonds, a pawn and a die."
+  twitter-card:
+    image-alt: "Bare Table. Games with pieces you already own. An ace of diamonds, a pawn and a die."
+    card-style: summary_large_image
   navbar:
     left:
       - text: Games
