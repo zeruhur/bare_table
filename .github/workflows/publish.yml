@@ -33,6 +33,27 @@ jobs:
               test -s "_site/${src%.qmd}.$ext"
             done
           done
+      - name: Complete Open Graph metadata
+        run: |
+          node <<'JS'
+          const fs = require('node:fs');
+          const pages = ['index.html', ...fs.readdirSync('_site/docs').filter(f => f.endsWith('.html')).map(f => 'docs/' + f)];
+          for (const page of pages) {
+            const file = '_site/' + page;
+            const html = fs.readFileSync(file, 'utf8');
+            const alt = 'Bare Table. Games with pieces you already own. An ace of diamonds, a pawn and a die.';
+            const tags = {
+              'og:url': 'https://zeruhur.icu/bare_table/' + (page === 'index.html' ? '' : page),
+              'og:type': page === 'index.html' ? 'website' : 'article',
+              'og:image:type': 'image/jpeg',
+              'og:image:alt': alt,
+              'twitter:image:alt': alt
+            };
+            const missing = Object.entries(tags).filter(([key]) => !html.includes('"' + key + '"'))
+              .map(([key,value]) => '<meta ' + (key.startsWith('og:') ? 'property' : 'name') + '="' + key + '" content="' + value + '">');
+            fs.writeFileSync(file, html.replace('</head>', missing.join('\n') + '\n</head>'));
+          }
+          JS
       - name: Validate social cards
         run: |
           test -s _site/assets/bare-table-social.jpg
