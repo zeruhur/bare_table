@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: _site
+  render: [index.qmd, "docs/*.qmd"]
+website:
+  title: "Bare Table"
+  description: "Five games with familiar pieces and a guide to designing your own."
+  navbar:
+    left:
+      - text: Games
+        href: index.qmd#games
+      - text: Manifesto
+        href: docs/manifesto.qmd
+      - text: For designers
+        href: docs/guidelines.qmd
+  page-footer:
+    left: "Roberto Bisceglie · Loreseed Workshop"
+    right: "[Bare Table Manifesto](docs/manifesto.qmd)"
+filters: [_extensions/gfm-callout.lua, _extensions/typst-pagebreak-h1.lua]
+format:
+  html:
+    theme:
+      light: [materia, assets/custom.scss]
+      dark: [darkly, assets/custom.scss]
+    css: assets/table.css
+    toc: true
+    toc-depth: 2
+    include-after-body: assets/format-links-top.html
+    format-links: [typst, epub, odt, gfm]

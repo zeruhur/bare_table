@@ -1,0 +1,48 @@
+---
+title: "The Bare Table Manifesto"
+author: Roberto Bisceglie
+format:
+  html: {}
+  typst:
+    fontsize: 11pt
+  epub: default
+  odt: default
+  gfm: default
+---
+
+Common components bring a game closer to the people playing it. They require no special order, no package delivered to the door, no collector’s edition, and no table filled with proprietary pieces.
+
+Familiar components allow a game to travel farther. It can survive the loss of a piece and still be played. It can move from one table to another, from one home to another, across languages and borders.
+
+This is not about giving up ambition.
+
+It is about choosing a different kind of ambition.
+
+Constraint is not imprisonment. It is a language. Limited components force every rule, action, and distinction to carry meaning. The elegance of a design is not measured by the number of its components, but by the clarity of the relationships between them.
+
+Bare Table games do not require a special object when an ordinary one can do the work. The identity of the game lives not in its components, but in its rules, its ideas, and the play they create.
+
+Familiar components also carry memories. Dice, cards, pawns, and tokens come with histories, associations, and habits of play. Returning to them is not merely nostalgia. It is exploration: questioning, reversing, combining, and uncovering new possibilities within what we thought we already knew.
+
+Old games are not territories to be left untouched.
+
+They are common ground.
+
+This ground is open to original games, reinterpreted games, forgotten games, and games that could emerge only from working with the familiar.
+
+No game is universal. No object belongs equally to every culture, context, or household. But every unnecessary thing we require places another object between the game and those who might play it.
+
+Bare Table games ask for little beyond what is already at hand and offer as much as they can.
+
+They are built to travel.
+
+Built to be taught.
+
+Built to be remade.
+
+Built to belong.
+
+---
+
+
+This work is licensed under Creative Commons Attribution-ShareAlike 4.0 International. To view a copy of this license, visit <https://creativecommons.org/licenses/by-sa/4.0/>
